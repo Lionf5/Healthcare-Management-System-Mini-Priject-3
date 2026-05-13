@@ -1,0 +1,98 @@
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\bin\Debug\net10.0\appsettings.Development.json
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\bin\Debug\net10.0\appsettings.json
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\bin\Debug\net10.0\ocelot.json
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\bin\Debug\net10.0\Gateway.staticwebassets.endpoints.json
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\bin\Debug\net10.0\Gateway.exe
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\bin\Debug\net10.0\Gateway.deps.json
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\bin\Debug\net10.0\Gateway.runtimeconfig.json
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\bin\Debug\net10.0\Gateway.dll
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\bin\Debug\net10.0\Gateway.pdb
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\bin\Debug\net10.0\FluentValidation.dll
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\bin\Debug\net10.0\IPAddressRange.dll
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\bin\Debug\net10.0\Microsoft.AspNetCore.JsonPatch.dll
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\bin\Debug\net10.0\Microsoft.AspNetCore.MiddlewareAnalysis.dll
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\bin\Debug\net10.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\bin\Debug\net10.0\Microsoft.Extensions.DiagnosticAdapter.dll
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\bin\Debug\net10.0\Newtonsoft.Json.dll
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\bin\Debug\net10.0\Newtonsoft.Json.Bson.dll
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\bin\Debug\net10.0\Ocelot.dll
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\obj\Debug\net10.0\Gateway.csproj.AssemblyReference.cache
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\obj\Debug\net10.0\Gateway.GeneratedMSBuildEditorConfig.editorconfig
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\obj\Debug\net10.0\Gateway.AssemblyInfoInputs.cache
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\obj\Debug\net10.0\Gateway.AssemblyInfo.cs
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\obj\Debug\net10.0\Gateway.csproj.CoreCompileInputs.cache
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\obj\Debug\net10.0\Gateway.MvcApplicationPartsAssemblyInfo.cs
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\obj\Debug\net10.0\Gateway.MvcApplicationPartsAssemblyInfo.cache
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\obj\Debug\net10.0\scopedcss\bundle\Gateway.styles.css
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\obj\Debug\net10.0\staticwebassets.build.json
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\obj\Debug\net10.0\staticwebassets.development.json
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\obj\Debug\net10.0\swae.build.ex.cache
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\obj\Debug\net10.0\Gateway.csproj.Up2Date
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\obj\Debug\net10.0\Gateway.dll
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\obj\Debug\net10.0\refint\Gateway.dll
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\obj\Debug\net10.0\Gateway.pdb
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\obj\Debug\net10.0\Gateway.genruntimeconfig.cache
+D:\CTS_Net_Angular\Projects\B1_.Net Angular_NadakuditiAjayKumar_Healthcare Appointment & Patient Management System III\HealthcareSolution\Gateway\obj\Debug\net10.0\ref\Gateway.dll
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\bin\Debug\net10.0\appsettings.Development.json
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\bin\Debug\net10.0\appsettings.json
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\bin\Debug\net10.0\ocelot.json
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\bin\Debug\net10.0\Gateway.staticwebassets.endpoints.json
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\bin\Debug\net10.0\Gateway.exe
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\bin\Debug\net10.0\Gateway.deps.json
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\bin\Debug\net10.0\Gateway.runtimeconfig.json
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\bin\Debug\net10.0\Gateway.dll
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\bin\Debug\net10.0\Gateway.pdb
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\bin\Debug\net10.0\FluentValidation.dll
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\bin\Debug\net10.0\IPAddressRange.dll
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\bin\Debug\net10.0\Microsoft.AspNetCore.JsonPatch.dll
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\bin\Debug\net10.0\Microsoft.AspNetCore.MiddlewareAnalysis.dll
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\bin\Debug\net10.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\bin\Debug\net10.0\Microsoft.Extensions.DiagnosticAdapter.dll
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\bin\Debug\net10.0\Newtonsoft.Json.dll
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\bin\Debug\net10.0\Newtonsoft.Json.Bson.dll
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\bin\Debug\net10.0\Ocelot.dll
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\obj\Debug\net10.0\Gateway.csproj.AssemblyReference.cache
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\obj\Debug\net10.0\Gateway.GeneratedMSBuildEditorConfig.editorconfig
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\obj\Debug\net10.0\Gateway.AssemblyInfoInputs.cache
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\obj\Debug\net10.0\Gateway.AssemblyInfo.cs
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\obj\Debug\net10.0\Gateway.csproj.CoreCompileInputs.cache
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\obj\Debug\net10.0\Gateway.MvcApplicationPartsAssemblyInfo.cs
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\obj\Debug\net10.0\Gateway.MvcApplicationPartsAssemblyInfo.cache
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\obj\Debug\net10.0\scopedcss\bundle\Gateway.styles.css
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\obj\Debug\net10.0\staticwebassets.build.json
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\obj\Debug\net10.0\staticwebassets.development.json
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\obj\Debug\net10.0\swae.build.ex.cache
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\obj\Debug\net10.0\Gateway.csproj.Up2Date
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\obj\Debug\net10.0\Gateway.dll
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\obj\Debug\net10.0\refint\Gateway.dll
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\obj\Debug\net10.0\Gateway.pdb
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\obj\Debug\net10.0\Gateway.genruntimeconfig.cache
+D:\CTS_Net_Angular\Projects\3_MS_AN\HealthcareSolution\Gateway\obj\Debug\net10.0\ref\Gateway.dll
